@@ -130,7 +130,7 @@ Link For M1 - <a href="https://github.com/orgs/fuel-for-thought/projects/1" targ
 
 Link For M2 - <a href="https://github.com/orgs/fuel-for-thought/projects/4/views/1" target="_blank" rel="noopener noreferrer">Milestone 2</a>
 
-Link For M3 - <a href="https://github.com/orgs/fuel-for-thought/projects/6" target="_blank" rel="noopener noreferrer">Milestone 2</a>
+Link For M3 - <a href="https://github.com/orgs/fuel-for-thought/projects/6" target="_blank" rel="noopener noreferrer">Milestone 3</a>
 
 ## Developer Guide
 Clone the Fuel for Thought source repository and open the project folder in VS Code. Use Node.js 24 and run npm ci in the project terminal to install dependencies. To test accounts, goals, and Community posts locally, add your development PostgreSQL connection string as DATABASE_URL in .env.local. Run npm run build followed by npm run dev, then open localhost:3000. Make changes on a branch named for your GitHub issue, run npm run build and npm test, and open a pull request for review.
