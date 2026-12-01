@@ -127,3 +127,5 @@ After signing in, click the profile circle in the top-right corner to open your 
 Link For M1 - <a href="https://github.com/orgs/fuel-for-thought/projects/1" target="_blank" rel="noopener noreferrer">Milestone 1</a>
 
 Link For M2 - <a href="https://github.com/orgs/fuel-for-thought/projects/4/views/1" target="_blank" rel="noopener noreferrer">Milestone 2</a>
+
+Link For M3 - <a href="https://github.com/orgs/fuel-for-thought/projects/6" target="_blank" rel="noopener noreferrer">Milestone 2</a>
