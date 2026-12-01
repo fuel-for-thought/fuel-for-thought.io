@@ -93,23 +93,24 @@ The Sign in page is where students sign in with their UH email. Anyone can also 
 ## User Guide
 
 #### Find food
+![Location](./assets/mockups/Landing.png)
 
 Search for a meal or place near UH Mānoa. Use filters like Under $10, Walk from campus, Vegetarian, or High protein to narrow your results. Use Sort by to compare options, then click a meal card to see the place’s menu and details.
 
 #### Community
-
+![Community](./assets/mockups/Post.png)
 Browse food tips from other students, or use the search box and filters to find posts that interest you. After signing in, click New post, enter a title and message, then select Publish post to share a recommendation or ask a question. Click Save post to bookmark a discussion and revisit it from your profile.
 
 #### Location details
-
+![Location](./assets/mockups/Location.png)
 Open a place from Find food to see its menu, listed prices, and estimated walking time from Campus Center. Use Walking directions or Open in OpenStreetMap to plan your trip. If you paid a different amount, sign in and click Report price next to the item to share what you paid.
 
 #### My goals
-
+![Goals](./assets/mockups/Goals.png)
 Enter your weekly food budget, choose a nutrition goal, and select any dietary needs. Choose how you get around and use the slider to set the longest trip you’re willing to make. The Your plan panel estimates your budget per meal as you make changes. Click Save goals to keep your preferences in your account.
 
 #### My profile
-
+![Profile](./assets/mockups/Profile.png)
 After signing in, click the profile circle in the top-right corner to open your account. Edit your username or choose a new profile picture, then click Save changes. Use Saved posts to revisit Community discussions you’ve bookmarked. To permanently close your account, select Delete my account and confirm with your current password.
 
 
