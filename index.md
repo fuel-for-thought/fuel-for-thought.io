@@ -161,9 +161,7 @@ Enter your weekly food budget, choose a nutrition goal, and record any dietary n
 #### Contact Us
 ![CONTACT](./assets/mockups/CONTACT.png)
 
-
-
-
+Use Contact us to report a price change, suggest a missing menu item, or tell the Fuel for Thought team about another issue. For a price change, choose the place, enter the item name as it appears on the menu, and enter the new price. Add any helpful details in the optional message field, then select Send.
 
 ## Team Contract
 <a href="https://docs.google.com/document/d/e/2PACX-1vT1X-l-g6en61Bl6EDyLUo0cAefKqoeDVzzF8YXy68kyon3Q86qhM3s4A1r5FZ0BK-Ewbm1j6nWUIFG/pub" target="_blank" rel="noopener noreferrer">Click Me to Open Team Contract</a>
