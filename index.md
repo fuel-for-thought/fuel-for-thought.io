@@ -12,6 +12,7 @@
 * [Github-Organization](#github-organization)
 * [Milestones](#milestones)
 * [Developer-Guide](#developer-guide)
+* [Community-Feedback](#community-feedback)
 * [Team-Members](#team-members)
 
 ## Description
@@ -134,3 +135,37 @@ Link For M3 - <a href="https://github.com/orgs/fuel-for-thought/projects/6" targ
 
 ## Developer Guide
 Clone the Fuel for Thought source repository and open the project folder in VS Code. Use Node.js 24 and run npm ci in the project terminal to install dependencies. To test accounts, goals, and Community posts locally, add your development PostgreSQL connection string as DATABASE_URL in .env.local. Run npm run build followed by npm run dev, then open localhost:3000. Make changes on a branch named for your GitHub issue, run npm run build and npm test, and open a pull request for review.
+
+## Community Feedback
+### Student 1
+
+Summary: The price filter helped the student find a lunch quickly in their budget range, but they wanted to sort by the price of the specific meal they could buy.
+
+The student looked for lunch under $10 with about 25 minutes between classes, so they turned on Under $10 and Walk from campus. Showing one menu item per card helped them compare several places without reading full menus. They hesitated when a card showed both a featured item’s price and a lower From price, because they couldn’t immediately tell which item the lower price referred to. They opened Show more to check the other options, which worked but took an extra step when they were trying to decide quickly. They suggested showing the cheapest matching item first whenever the budget filter is active.
+
+### Student 2
+The student completed the review workflow, but wanted clearer confirmation that their draft was saved and where to find it again.
+
+The student started a review by typing the restaurant name and selecting it from the suggestions. They found the meal name, rating, and price easy to enter, but paused at the nutrition fields because they didn’t know the calorie or protein counts. They saved the draft before adding a photo, then looked in My profile and reopened it from Drafts. Seeing their previous entries restored gave them confidence that they could start a review on campus and finish it later. They suggested marking optional fields more visibly and putting a View drafts shortcut in the save confirmation.
+
+### Student 3
+Summary: The student could follow the thread once they opened it, but the reply button made the reply action easy to miss.
+
+The student opened a Community post and looked for a way to respond directly to another student’s comment. They initially noticed the main comment box and only recognized the speech bubble as the reply action after looking more closely. Once the form opened, the quoted excerpt made it clear who they were responding to, and the word counter helped them keep their response short. After posting, they could distinguish their indented reply from the main comments and collapse the thread to keep reading. They suggested adding a short Reply label on mobile, where hovering over the icon isn’t an option.
+
+### Student 4
+Summary: The student found their past activity and password settings but wanted the Help guide to take them directly to the relevant controls.
+
+The student opened My profile, selected My comments, and clicked a previous comment to return to its discussion. They then found Change password in the profile menu and used the eye icon to check their typing before submitting. The section links helped them move between tasks without scrolling through the entire profile page. They also found the Help button easily and liked that each topic could expand separately, although they had to remember some of the steps after closing the guide. They suggested adding direct links to specific settings, such as Drafts and Change password, so they could jump straight from the instructions to the task.
+
+### Student 5
+Summary: The travel selector was easy to use, and the student wanted to know when the listed hours were last checked.
+
+The student turned on Open now and looked for a place they could reach before their next commitment. The Open until label helped them rule out a spot that would close soon, while Hours unknown left them unsure whether the trip was worth it. On the place page, they switched from Walk to Bus and liked that the dropdown kept the page compact. They used Get directions to check the route and understood that the estimate on the site didn’t account for an exact bus departure. They suggested showing when the hours were last checked so they could judge whether to verify them before leaving.
+
+### Student #3
+
+## Team Members
+- Miguel
+- Herman
+- Aaron
