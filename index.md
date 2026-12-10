@@ -178,7 +178,7 @@ Link For M2 - <a href="https://github.com/orgs/fuel-for-thought/projects/4/views
 Link For M3 - <a href="https://github.com/orgs/fuel-for-thought/projects/6" target="_blank" rel="noopener noreferrer">Milestone 3</a>
 
 ## Developer Guide
-Clone the Fuel for Thought source repository and open the project folder in VS Code. Use Node.js 24 and run npm ci in the project terminal to install dependencies. To test accounts, goals, and Community posts locally, add your development PostgreSQL connection string as DATABASE_URL in .env.local. Run npm run build followed by npm run dev, then open localhost:3000. Make changes on a branch named for your GitHub issue, run npm run build and npm test, and open a pull request for review.
+Clone the Fuel for Thought repository, open the project folder in VS Code, and run npm ci using Node.js 24. To test accounts, goals, Community posts, or Admin features locally, set DATABASE_URL in .env.local to a development PostgreSQL database. You can browse the starter Find food listings without a database. Run npm run build followed by npm run dev, then open http://localhost:3000. If that port is in use, run PORT=3001 npm run dev and open http://localhost:3001 instead. Make changes on a branch named for your GitHub issue, then run npm run build, npm run lint, and npm test before opening a pull request. Use the Vercel preview to review your changes before merging into main, which deploys to the live site.
 
 ## Community Feedback
 ### Student 1
@@ -206,8 +206,6 @@ The student opened My profile, selected My comments, and clicked a previous comm
 Summary: The travel selector was easy to use, and the student wanted to know when the listed hours were last checked.
 
 The student turned on Open now and looked for a place they could reach before their next commitment. The Open until label helped them rule out a spot that would close soon, while Hours unknown left them unsure whether the trip was worth it. On the place page, they switched from Walk to Bus and liked that the dropdown kept the page compact. They used Get directions to check the route and understood that the estimate on the site didn’t account for an exact bus departure. They suggested showing when the hours were last checked so they could judge whether to verify them before leaving.
-
-### Student #3
 
 ## Team Members
 - Miguel
