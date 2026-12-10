@@ -67,7 +67,7 @@ The application will also demonstrate several design concepts.
 
 The landing page introduces Fuel for Thought and gives students a place to get started, while the Goals page lets them save their weekly food budget, nutrition goals, dietary needs, and transportation options. The search page displays nearby restaurants, grocery stores, and campus dining options alongside a map so students can compare prices and distances. The Community Dashboard lets students share and rate food recommendations and filter posts for budget-friendly, high-protein, or low-calorie options.
 
-### Application and Integration
+### Application and Integration 
 
 #### Community
 
@@ -115,6 +115,32 @@ Enter your weekly food budget, choose a nutrition goal, and select any dietary n
 #### My profile
 ![Profile](./assets/mockups/Profile.png)
 After signing in, click the profile circle in the top-right corner to open your account. Edit your username or choose a new profile picture, then click Save changes. Use Saved posts to revisit Community discussions you’ve bookmarked. To permanently close your account, select Delete my account and confirm with your current password.
+
+## M3 user guide
+#### Landing Page
+![LP](./assets/mockups/LP.png)
+
+#### Shop Page
+![LP2](./assets/mockups/LP2.png)
+
+#### Community Page
+![COM](./assets/mockups/COM.png)
+
+#### Community Page Replies
+![COM3](./assets/mockups/COM3.png)
+
+#### Posting Posts
+![COM2](./assets/mockups/COM2.png)
+
+#### Profile Features
+![PROF](./assets/mockups/PROF.png)
+
+#### Help
+![HELP](./assets/mockups/HELP.png)
+
+#### Goals
+![GOALS](./assets/mockups/GOALS.png)
+
 
 
 
