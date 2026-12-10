@@ -120,26 +120,46 @@ After signing in, click the profile circle in the top-right corner to open your 
 #### Landing Page
 ![LP](./assets/mockups/LP.png)
 
+Search for a dish or place near UH Mānoa, then narrow your results with filters such as Open now, Under $10, or Vegetarian. Use Sort by to order results by what matters to you, such as price or walking time. Select a place card to open its menu, hours, and directions.
+
+
 #### Shop Page
 ![LP2](./assets/mockups/LP2.png)
+
+Open a place page to check starting prices, distance from Campus Center, and meal plan acceptance where applicable. Switch between Walk, Bike, Drive, and Bus to see an estimated travel time, then select Get directions to plan your trip. Search or sort the menu to compare prices and nutrition, or use Save meal and Report price on individual items.
 
 #### Community Page
 ![COM](./assets/mockups/COM.png)
 
+Browse food finds shared by other UH students, search for a post or place, or narrow the feed with tags such as Budget and High protein. Use Popular places and Popular posts to discover recommendations, and select a post title to open its full discussion. When signed in, select New post to share a food find of your own.
+
 #### Community Page Replies
 ![COM3](./assets/mockups/COM3.png)
+
+Use Add a comment to join the discussion, or select the speech bubble under a comment to reply directly. Replies appear beneath the original comment and can be collapsed or expanded. Use Report to flag a comment or the trash icon to delete your own reply.
 
 #### Posting Posts
 ![COM2](./assets/mockups/COM2.png)
 
+From Community, select New post to review a meal. Choose a place from the suggestions or type it manually, then enter what you ordered and add details such as your rating, price, nutrition, or travel time. Include a photo or written tips if you like, and save a draft if you want to finish later.
+
 #### Profile Features
 ![PROF](./assets/mockups/PROF.png)
+
+Open My profile to update your username or upload a profile picture, then select Save changes. Use the menu on the right to change your password, revisit your posts and comments, resume drafts, find saved items, or review your goals.
 
 #### Help
 ![HELP](./assets/mockups/HELP.png)
 
+Select Help in the bottom-right corner to open step-by-step instructions for common tasks. Expand a topic to learn how to find food, write a review, reply to a comment, manage saved items and goals, or report a price. Select Close to return to the page you were using.
+
 #### Goals
 ![GOALS](./assets/mockups/GOALS.png)
+
+Enter your weekly food budget, choose a nutrition goal, and record any dietary needs and transportation options. The Your plan panel shows your estimated budget per meal and explains which preferences Find food can apply. Select Find food that fits to browse results using those criteria.
+
+#### Contact Us
+![CONTACT](./assets/mockups/CONTACT.png)
 
 
 
