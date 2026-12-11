@@ -97,6 +97,8 @@ The Sign in page is where students sign in with their UH email. Anyone can also 
 
 ## User Guide
 
+### M2 Version for user guide
+
 #### Find food
 ![Location](./assets/mockups/Landing.png)
 
@@ -118,7 +120,8 @@ Enter your weekly food budget, choose a nutrition goal, and select any dietary n
 ![Profile](./assets/mockups/Profile.png)
 After signing in, click the profile circle in the top-right corner to open your account. Edit your username or choose a new profile picture, then click Save changes. Use Saved posts to revisit Community discussions you’ve bookmarked. To permanently close your account, select Delete my account and confirm with your current password.
 
-## M3 user guide
+### M3 version for user guide
+
 #### Landing Page
 ![LP](./assets/mockups/LP.png)
 
