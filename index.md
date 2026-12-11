@@ -183,7 +183,56 @@ Link For M2 - <a href="https://github.com/orgs/fuel-for-thought/projects/4/views
 Link For M3 - <a href="https://github.com/orgs/fuel-for-thought/projects/6" target="_blank" rel="noopener noreferrer">Milestone 3</a>
 
 ## Developer Guide
-Clone the Fuel for Thought repository, open the project folder in VS Code, and run npm ci using Node.js 24. To test accounts, goals, Community posts, or Admin features locally, set DATABASE_URL in .env.local to a development PostgreSQL database. You can browse the starter Find food listings without a database. Run npm run build followed by npm run dev, then open http://localhost:3000. If that port is in use, run PORT=3001 npm run dev and open http://localhost:3001 instead. Make changes on a branch named for your GitHub issue, then run npm run build, npm run lint, and npm test before opening a pull request. Use the Vercel preview to review your changes before merging into main, which deploys to the live site.
+### Running Fuel for Thought locally
+1. Install Node.js 24 and confirm your version. Open Terminal and run the command below. The output should start with v24.
+   '''
+   node --version
+   '''
+2. Clone the repository and install dependencies.
+   '''
+   git clone https://github.com/fuel-for-thought/fuel-for-thought.git
+   cd fuel-for-thought
+   npm ci
+   ''''
+   In VS Code, choose File → Open Folder and select the cloned fuel-for-thought folder.
+   
+3. Connect a development PostgreSQL database. In VS Code, create .env.local next to package.json and add the following line. Replace the placeholder with the full connection string from your development database provider.
+   '''
+   DATABASE_URL="paste-your-development-postgresql-connection-string-here"
+   '''
+   
+4. Build and start the development server.
+   '''
+   npm run build
+   npm run dev
+   '''
+   Open http://localhost:3000. If port 3000 is in use, run PORT=3001 npm run dev and open http://localhost:3001.
+   
+### Making and testing changes
+1. Create a branch for your GitHub issue. For issue "", run the following commands.
+   '''
+   git switch main
+   git pull --ff-only
+   git switch -c issue-42
+   '''
+   
+3. Run the checks after editing the code.
+   '''
+   npm run build
+   npm run lint
+   npm test
+   npx playwright install chromium
+   npx playwright test
+   '''
+   
+5. Open a pull request into main. Commit and push your changes. Review the Vercel preview and confirm that GitHub Actions passes before merging.
+   
+### Deploying the application
+1. In Vercel, select Add New → Project and import the fuel-for-thought/fuel-for-thought GitHub repository.
+2. Set the production branch to main. 
+3. Open Settings → Environment Variables. Add DATABASE_URL and paste your production PostgreSQL connection string as its value. Select Production.
+4. Deploy the project. 
+5. Open the deployed URL and verify that Find food loads. Sign in with a test account, save a change in My goals, and reload the page to confirm it persisted. 
 
 ## Community Feedback
 ### Student 1
