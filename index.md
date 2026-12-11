@@ -185,45 +185,45 @@ Link For M3 - <a href="https://github.com/orgs/fuel-for-thought/projects/6" targ
 ## Developer Guide
 ### Running Fuel for Thought locally
 1. Install Node.js 24 and confirm your version. Open Terminal and run the command below. The output should start with v24.
-   '''
+   ```
    node --version
-   '''
+   ```
 2. Clone the repository and install dependencies.
-   '''
+   ```
    git clone https://github.com/fuel-for-thought/fuel-for-thought.git
    cd fuel-for-thought
    npm ci
-   ''''
+   ```
    In VS Code, choose File → Open Folder and select the cloned fuel-for-thought folder.
    
 3. Connect a development PostgreSQL database. In VS Code, create .env.local next to package.json and add the following line. Replace the placeholder with the full connection string from your development database provider.
-   '''
+   ```
    DATABASE_URL="paste-your-development-postgresql-connection-string-here"
-   '''
+   ```
    
 4. Build and start the development server.
-   '''
+   ```
    npm run build
    npm run dev
-   '''
+   ```
    Open http://localhost:3000. If port 3000 is in use, run PORT=3001 npm run dev and open http://localhost:3001.
    
 ### Making and testing changes
 1. Create a branch for your GitHub issue. For issue "", run the following commands.
-   '''
+   ```
    git switch main
    git pull --ff-only
    git switch -c issue-42
-   '''
-   
+   ```
+
 3. Run the checks after editing the code.
-   '''
+   ```
    npm run build
    npm run lint
    npm test
    npx playwright install chromium
    npx playwright test
-   '''
+   ```
    
 5. Open a pull request into main. Commit and push your changes. Review the Vercel preview and confirm that GitHub Actions passes before merging.
    
