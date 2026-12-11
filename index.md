@@ -232,7 +232,14 @@ Link For M3 - <a href="https://github.com/orgs/fuel-for-thought/projects/6" targ
 2. Set the production branch to main. 
 3. Open Settings → Environment Variables. Add DATABASE_URL and paste your production PostgreSQL connection string as its value. Select Production.
 4. Deploy the project. 
-5. Open the deployed URL and verify that Find food loads. Sign in with a test account, save a change in My goals, and reload the page to confirm it persisted. 
+5. Open the deployed URL and verify that Find food loads. Sign in with a test account, save a change in My goals, and reload the page to confirm it persisted.
+
+## Development History
+Milestone 1 — Planning and first deployment. The team defined Fuel for Thought around helping UH Mānoa students find affordable meals. We created paper mockups, published the project homepage, and deployed the initial website on Vercel.
+
+Milestone 2 — Core features. We built Find food, added PostgreSQL-backed student accounts and saved goals, and introduced Community posts so students could share food recommendations.
+
+Milestone 3 — Expanded data and student tools. We expanded the catalog to 34 dining locations and 694 menu items, added meal generation and travel options, and improved Community with structured reviews, replies, and helpful votes. We also added account settings, an in-site Help guide, and admin moderation, and expanded automated testing with Playwright and GitHub Actions.
 
 ## Community Feedback
 ### Student 1
