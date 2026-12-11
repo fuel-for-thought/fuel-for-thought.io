@@ -1,5 +1,7 @@
 # Fuel-For-Thought
 
+[![CI](https://github.com/fuel-for-thought/fuel-for-thought/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/fuel-for-thought/fuel-for-thought/actions/workflows/ci.yml)
+
 ## Table of contents
 
 * [Description](#description)
